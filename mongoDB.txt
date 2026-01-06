@@ -1,0 +1,5 @@
+Db_url=mongodb+srv://naziaNaz:nazia21naz@cluster0.v4g4ltc.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+
+
+
+mongodb+srv://naziaNaz:<db_password>@cluster0.csxcpoa.mongodb.net/?appName=Cluster0

@@ -1,0 +1,31 @@
+name:  my-project
+
+services:
+    
+  bb:
+    image: busybox
+    container_name: nazia-cont
+    networks:
+       - my_new_network
+    volumes:
+      - nazia_volume 
+
+
+# docker run -itd -v c:desktop/nazia-folder:home/new-folder --name nazia-cont busybox
+
+  ub:
+    image: ubuntu
+    container_name: sadia-cont
+    networks:
+       - my_new_network
+    volumes:
+     - ahmed_volume   
+    
+# docker run -itd --name sadia-cont ubuntu
+
+networks:
+  my_new_network:
+    driver: bridge
+volumes:
+   nazia_volume: # laptop path: docker volume path   
+   ahmed_volume: # laptop path: docker volume path 

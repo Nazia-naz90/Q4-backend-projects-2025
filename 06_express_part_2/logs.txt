@@ -1,0 +1,3 @@
+1760733036308 method GET Middleware Auth Check passed ✅ on path: /books
+1760733112923 method GET Middleware Auth Check passed ✅ on path: /books/1
+1760733390373 method GET Middleware Auth Check passed ✅ on path: /books/1
